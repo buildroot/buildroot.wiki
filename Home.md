@@ -1,1 +1,1 @@
-Idi nahui
+Welcome to the buildroot wiki!
